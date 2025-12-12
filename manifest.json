@@ -12,7 +12,9 @@
         "https://typst.app/project/*",
         "https://codepen.io/pen/*",
         "https://codepen.io/pen",
-        "https://leetcode.com/problems/*"
+        "https://leetcode.com/problems/*",
+        "https://gemini.google.com/*",
+        "https://jules.google.com/*"
       ],
       "js": ["core.js"]
     },
